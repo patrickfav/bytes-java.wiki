@@ -11,23 +11,28 @@
 # Benchmark mode: Throughput, ops/time
 # i7 7700K / 24G
 
-Benchmark                                (byteLength)   Mode  Cnt         Score         Error  Units
-EncodingJmhBenchmark.encodeBase64Apache             1  thrpt    5   1297266,328 ±   61116,804  ops/s
-EncodingJmhBenchmark.encodeBase64Apache            16  thrpt    5   1056858,194 ±    7461,885  ops/s
-EncodingJmhBenchmark.encodeBase64Apache            32  thrpt    5    954094,951 ±    3136,270  ops/s
-EncodingJmhBenchmark.encodeBase64Apache           128  thrpt    5    468232,651 ±    5048,887  ops/s
-EncodingJmhBenchmark.encodeBase64Apache           512  thrpt    5    172531,286 ±     245,013  ops/s
-EncodingJmhBenchmark.encodeBase64Apache       1000000  thrpt    5       103,087 ±       3,337  ops/s
-EncodingJmhBenchmark.encodeBase64Guava              1  thrpt    5  11002948,283 ±  169824,621  ops/s
-EncodingJmhBenchmark.encodeBase64Guava             16  thrpt    5   5913773,838 ± 1325928,016  ops/s
-EncodingJmhBenchmark.encodeBase64Guava             32  thrpt    5   3889880,234 ±    2645,940  ops/s
-EncodingJmhBenchmark.encodeBase64Guava            128  thrpt    5   1384219,040 ±     875,886  ops/s
-EncodingJmhBenchmark.encodeBase64Guava            512  thrpt    5    353941,696 ±     819,812  ops/s
-EncodingJmhBenchmark.encodeBase64Guava        1000000  thrpt    5       231,455 ±       3,512  ops/s
-EncodingJmhBenchmark.encodeBase64Okio               1  thrpt    5  13084374,064 ±  246539,284  ops/s
-EncodingJmhBenchmark.encodeBase64Okio              16  thrpt    5   7027920,279 ±   27967,718  ops/s
-EncodingJmhBenchmark.encodeBase64Okio              32  thrpt    5   4443578,039 ±   79154,630  ops/s
-EncodingJmhBenchmark.encodeBase64Okio             128  thrpt    5   1683533,602 ±  148071,233  ops/s
-EncodingJmhBenchmark.encodeBase64Okio             512  thrpt    5    240511,696 ±   16668,015  ops/s
-EncodingJmhBenchmark.encodeBase64Okio         1000000  thrpt    5       115,156 ±       8,894  ops/s
+EncodingJmhBenchmark.encodeBase64Apache              1  thrpt    5   1318131,937 ±   16339,198  ops/s
+EncodingJmhBenchmark.encodeBase64Apache             16  thrpt    5   1069180,566 ±    1174,315  ops/s
+EncodingJmhBenchmark.encodeBase64Apache             32  thrpt    5    952877,557 ±    1034,081  ops/s
+EncodingJmhBenchmark.encodeBase64Apache            128  thrpt    5    470671,111 ±    3890,514  ops/s
+EncodingJmhBenchmark.encodeBase64Apache            512  thrpt    5    172110,829 ±     213,959  ops/s
+EncodingJmhBenchmark.encodeBase64Apache        1000000  thrpt    5       102,850 ±       3,624  ops/s
+EncodingJmhBenchmark.encodeBase64Guava               1  thrpt    5  10807902,000 ±  909701,319  ops/s
+EncodingJmhBenchmark.encodeBase64Guava              16  thrpt    5   5703135,415 ±    7063,849  ops/s
+EncodingJmhBenchmark.encodeBase64Guava              32  thrpt    5   3875269,919 ±    5242,293  ops/s
+EncodingJmhBenchmark.encodeBase64Guava             128  thrpt    5   1378103,987 ±    1333,459  ops/s
+EncodingJmhBenchmark.encodeBase64Guava             512  thrpt    5    346530,050 ±     407,467  ops/s
+EncodingJmhBenchmark.encodeBase64Guava         1000000  thrpt    5       232,082 ±       4,882  ops/s
+EncodingJmhBenchmark.encodeBase64Okio                1  thrpt    5  14068294,672 ± 3751801,084  ops/s
+EncodingJmhBenchmark.encodeBase64Okio               16  thrpt    5   6973717,092 ±   97091,658  ops/s
+EncodingJmhBenchmark.encodeBase64Okio               32  thrpt    5   4641793,472 ±  107239,983  ops/s
+EncodingJmhBenchmark.encodeBase64Okio              128  thrpt    5   1771447,895 ±   28595,096  ops/s
+EncodingJmhBenchmark.encodeBase64Okio              512  thrpt    5    276164,010 ±    6808,837  ops/s
+EncodingJmhBenchmark.encodeBase64Okio          1000000  thrpt    5       102,610 ±       5,899  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk             1  thrpt    5  11713907,451 ± 1928162,113  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk            16  thrpt    5   6816928,904 ±   30601,543  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk            32  thrpt    5   5087048,151 ±   14096,769  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk           128  thrpt    5   1905604,168 ±   40709,235  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk           512  thrpt    5    568632,043 ±     428,865  ops/s
+EncodingJmhBenchmark.encodeBase64OpenJdk       1000000  thrpt    5       270,155 ±      29,743  ops/s
 ```
