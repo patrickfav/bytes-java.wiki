@@ -56,11 +56,16 @@ EncodingJmhBenchmark.encodeOnlyBase64OpenJdk       1000000  thrpt    3      751,
 ### JDK 17
 
 ```
-Result "at.favre.lib.bytes.EncodingHexJmhBenchmark.encodeStackOverflowCode2":
-  1122,293 ±(99.9%) 22,228 ops/s [Average]
-  (min, avg, max) = (1120,894, 1122,293, 1123,116), stdev = 1,218
-  CI (99.9%): [1100,065, 1144,521] (assumes normal distribution)
-
+# JMH version: 1.35
+# VM version: JDK 17.0.4, OpenJDK 64-Bit Server VM, 17.0.4+8
+# VM invoker: C:\Users\PatrickF\.jdks\temurin-17.0.4\bin\java.exe
+# VM options: -javaagent:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\lib\idea_rt.jar=63141:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\bin -Dfile.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 3 s each
+# Measurement: 3 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
 
 # Run complete. Total time: 00:25:40
 
@@ -125,11 +130,16 @@ EncodingHexJmhBenchmark.encodeStackOverflowCode2       1000000  thrpt    3      
 ### JDK 8
 
 ```
-Result "at.favre.lib.bytes.EncodingHexJmhBenchmark.encodeStackOverflowCode2":
-  1049,595 ±(99.9%) 93,412 ops/s [Average]
-  (min, avg, max) = (1045,195, 1049,595, 1055,215), stdev = 5,120
-  CI (99.9%): [956,183, 1143,007] (assumes normal distribution)
-
+# JMH version: 1.35
+# VM version: JDK 1.8.0_202, OpenJDK 64-Bit Server VM, 25.202-b08
+# VM invoker: C:\Program Files\AdoptOpenJDK\jdk-8.0.202.08\jre\bin\java.exe
+# VM options: -javaagent:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\lib\idea_rt.jar=62292:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\bin -Dfile.encoding=UTF-8
+# Blackhole mode: full + dont-inline hint (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 3 s each
+# Measurement: 3 iterations, 10 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
 
 # Run complete. Total time: 00:25:54
 
