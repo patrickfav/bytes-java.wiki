@@ -58,7 +58,7 @@ EncodingJmhBenchmark.encodeOnlyBase64OpenJdk       1000000  thrpt    3      751,
 ```
 # JMH version: 1.35
 # VM version: JDK 17.0.4, OpenJDK 64-Bit Server VM, 17.0.4+8
-# VM invoker: C:\Users\PatrickF\.jdks\temurin-17.0.4\bin\java.exe
+# VM invoker: C:\...\.jdks\temurin-17.0.4\bin\java.exe
 # VM options: -javaagent:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\lib\idea_rt.jar=63141:C:\...\AppData\Local\JetBrains\Toolbox\apps\IDEA-U\ch-0\222.3345.118\bin -Dfile.encoding=UTF-8
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 2 iterations, 3 s each
