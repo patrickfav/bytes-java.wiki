@@ -124,6 +124,7 @@ EncodingHexJmhBenchmark.encodeStackOverflowCode2       1000000  thrpt    3      
 
 ### JDK 8
 
+```
 Result "at.favre.lib.bytes.EncodingHexJmhBenchmark.encodeStackOverflowCode2":
   1049,595 ±(99.9%) 93,412 ops/s [Average]
   (min, avg, max) = (1045,195, 1049,595, 1055,215), stdev = 5,120
@@ -181,6 +182,5 @@ EncodingHexJmhBenchmark.encodeStackOverflowCode2            32  thrpt    3  1587
 EncodingHexJmhBenchmark.encodeStackOverflowCode2           128  thrpt    3   7375691,213 ±  2440196,295  ops/s
 EncodingHexJmhBenchmark.encodeStackOverflowCode2           512  thrpt    3   2147273,997 ±    32629,513  ops/s
 EncodingHexJmhBenchmark.encodeStackOverflowCode2       1000000  thrpt    3      1049,595 ±       93,412  ops/s
-
-Process finished with exit code 0
+```
 
