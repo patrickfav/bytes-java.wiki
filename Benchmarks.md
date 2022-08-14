@@ -53,6 +53,8 @@ EncodingJmhBenchmark.encodeOnlyBase64OpenJdk       1000000  thrpt    3      751,
 
 ## Ryzen 5900X
 
+### JDK 17
+
 ```
 Result "at.favre.lib.bytes.EncodingHexJmhBenchmark.encodeStackOverflowCode2":
   1122,293 ±(99.9%) 22,228 ops/s [Average]
@@ -119,3 +121,66 @@ EncodingHexJmhBenchmark.encodeStackOverflowCode2           512  thrpt    3   225
 EncodingHexJmhBenchmark.encodeStackOverflowCode2       1000000  thrpt    3      1122,293 ±       22,228  ops/s
 
 ```
+
+### JDK 8
+
+Result "at.favre.lib.bytes.EncodingHexJmhBenchmark.encodeStackOverflowCode2":
+  1049,595 ±(99.9%) 93,412 ops/s [Average]
+  (min, avg, max) = (1045,195, 1049,595, 1055,215), stdev = 5,120
+  CI (99.9%): [956,183, 1143,007] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:25:54
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+Benchmark                                         (byteLength)   Mode  Cnt         Score          Error  Units
+EncodingHexJmhBenchmark.encodeBigInteger                     4  thrpt    3   9333868,849 ±  3894397,371  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger                     8  thrpt    3   4047220,801 ±   429446,689  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger                    16  thrpt    3   2407526,211 ±   114239,702  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger                    32  thrpt    3   1220847,723 ±    42102,349  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger                   128  thrpt    3    211012,498 ±     8304,562  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger                   512  thrpt    3     40888,638 ±     1577,013  ops/s
+EncodingHexJmhBenchmark.encodeBigInteger               1000000  thrpt    3         5,401 ±        0,149  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                       4  thrpt    3  30613483,876 ±   537736,621  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                       8  thrpt    3  21432227,942 ±  2686923,886  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                      16  thrpt    3  19390972,849 ±   665525,732  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                      32  thrpt    3  15213485,653 ±   729118,879  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                     128  thrpt    3   6591738,552 ±   197300,348  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                     512  thrpt    3   1772463,045 ±   457442,875  ops/s
+EncodingHexJmhBenchmark.encodeBytesLib                 1000000  thrpt    3       896,453 ±       29,679  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                    4  thrpt    3  20947931,772 ± 23857593,063  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                    8  thrpt    3  16514682,007 ±   695689,124  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                   16  thrpt    3  12196405,364 ±   882219,900  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                   32  thrpt    3   8589420,490 ±  1266396,533  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                  128  thrpt    3   3113779,210 ±    96236,236  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib                  512  thrpt    3    838036,695 ±     9111,954  ops/s
+EncodingHexJmhBenchmark.encodeOldBytesLib              1000000  thrpt    3       143,409 ±       77,980  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                    4  thrpt    3  28925917,282 ±  1909118,263  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                    8  thrpt    3  24633538,637 ±  1976249,711  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                   16  thrpt    3  18627196,959 ±   161703,637  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                   32  thrpt    3  14708733,929 ±  5488378,578  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                  128  thrpt    3   6640536,630 ±   208149,440  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky                  512  thrpt    3   1865910,408 ±    36249,944  ops/s
+EncodingHexJmhBenchmark.encodeSchallinsky              1000000  thrpt    3       875,940 ±      608,061  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1             4  thrpt    3  30130846,282 ±  3670664,087  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1             8  thrpt    3  25747757,359 ±  1837807,768  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1            16  thrpt    3  19435881,479 ±  4796200,589  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1            32  thrpt    3  15339205,263 ±   481716,466  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1           128  thrpt    3   6732995,825 ±   150642,614  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1           512  thrpt    3   1891953,715 ±    26048,908  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode1       1000000  thrpt    3       887,777 ±      125,344  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2             4  thrpt    3  31648591,182 ±   953394,103  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2             8  thrpt    3  26786077,183 ±   225195,917  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2            16  thrpt    3  20598995,852 ±  1062913,974  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2            32  thrpt    3  15871946,268 ±   992030,494  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2           128  thrpt    3   7375691,213 ±  2440196,295  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2           512  thrpt    3   2147273,997 ±    32629,513  ops/s
+EncodingHexJmhBenchmark.encodeStackOverflowCode2       1000000  thrpt    3      1049,595 ±       93,412  ops/s
+
+Process finished with exit code 0
+
